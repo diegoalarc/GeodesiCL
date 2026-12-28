@@ -1,0 +1,5 @@
+{"type":"FeatureCollection","metadata":{"generated":1706745600000,"status":200,"title":"SYNTHETIC sample with the USGS GeoJSON schema (not real catalogue data)","count":3},"features":[
+{"type":"Feature","properties":{"mag":5.2,"place":"synthetic sample, 10 km NW of Test Town","time":1704067200000,"type":"earthquake"},"geometry":{"type":"Point","coordinates":[-70.6,-33.4,35.1]},"id":"sample0001"},
+{"type":"Feature","properties":{"mag":4.6,"place":"synthetic sample, \"escaped\" name, Chile","time":1705276800000,"type":"earthquake"},"geometry":{"type":"Point","coordinates":[-71.3,-27.1,12.0]},"id":"sample0002"},
+{"type":"Feature","properties":{"mag":null,"place":null,"time":1706400000000,"type":"explosion"},"geometry":{"type":"Point","coordinates":[-68.9,-41.2,null]},"id":"sample0003"}
+],"bbox":[-71.3,-41.2,-68.9,-27.1]}

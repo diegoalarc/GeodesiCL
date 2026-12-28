@@ -1,0 +1,49 @@
+"id","description","a","inv_flattening","semi_minor_axis"
+"PSAD56","Provisional Southamerican 56",6378388,297,NA
+"SAD69","South American Datum 69",6378160,298.25,NA
+"MERIT","MERIT 1983",6378137,298.257,NA
+"SGS85","Soviet Geodetic System 85",6378136,298.257,NA
+"GRS80","GRS 1980(IUGG, 1980)",6378137,298.257222101,NA
+"IAU76","IAU 1976",6378140,298.257,NA
+"airy","Airy 1830",6377563.396,299.3249646,NA
+"APL4.9","Appl. Physics. 1965",6378137,298.25,NA
+"NWL9D","Naval Weapons Lab., 1965",6378145,298.25,NA
+"mod_airy","Modified Airy",6377340.189,NA,6356034.446
+"andrae","Andrae 1876 (Den., Iclnd.)",6377104.43,300,NA
+"danish","Andrae 1876 (Denmark, Iceland)",6377019.2563,300,NA
+"aust_SA","Australian Natl & S. Amer. 1969",6378160,298.25,NA
+"GRS67","GRS 67(IUGG 1967)",6378160,298.247167427,NA
+"GSK2011","GSK-2011",6378136.5,298.2564151,NA
+"bessel","Bessel 1841",6377397.155,299.1528128,NA
+"bess_nam","Bessel 1841 (Namibia)",6377483.865,299.1528128,NA
+"clrk66","Clarke 1866",6378206.4,NA,6356583.8
+"clrk80","Clarke 1880 mod.",6378249.145,293.4663,NA
+"clrk80ign","Clarke 1880 (IGN).",6378249.2,293.466021293627,NA
+"CPM","Comm. des Poids et Mesures 1799",6375738.7,334.29,NA
+"delmbr","Delambre 1810 (Belgium)",6376428,311.5,NA
+"engelis","Engelis 1985",6378136.05,298.2566,NA
+"evrst30","Everest 1830",6377276.345,300.8017,NA
+"evrst48","Everest 1948",6377304.063,300.8017,NA
+"evrst56","Everest 1956",6377301.243,300.8017,NA
+"evrst69","Everest 1969",6377295.664,300.8017,NA
+"evrstSS","Everest (Sabah & Sarawak)",6377298.556,300.8017,NA
+"fschr60","Fischer (Mercury Datum) 1960",6378166,298.3,NA
+"fschr60m","Modified Fischer 1960",6378155,298.3,NA
+"fschr68","Fischer 1968",6378150,298.3,NA
+"helmert","Helmert 1906",6378200,298.3,NA
+"hough","Hough",6378270,297,NA
+"intl","International 1909 (Hayford)",6378388,297,NA
+"krass","Krassovsky, 1942",6378245,298.3,NA
+"kaula","Kaula 1961",6378163,298.24,NA
+"lerch","Lerch 1979",6378139,298.257,NA
+"mprts","Maupertius 1738",6397300,191,NA
+"new_intl","New International 1967",6378157.5,NA,6356772.2
+"plessis","Plessis 1817 (France)",6376523,NA,6355863
+"PZ90","PZ-90",6378136,298.25784,NA
+"SEasia","Southeast Asia",6378155,NA,6356773.3205
+"walbeck","Walbeck",6376896,NA,6355834.8467
+"WGS60","WGS 60",6378165,298.3,NA
+"WGS66","WGS 66",6378145,298.25,NA
+"WGS72","WGS 72",6378135,298.26,NA
+"WGS84","WGS 84",6378137,298.257223563,NA
+"sphere","Normal Sphere (r=6370997)",6370997,NA,6370997

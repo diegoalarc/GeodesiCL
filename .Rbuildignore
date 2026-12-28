@@ -6,7 +6,10 @@
 ^data-raw$
 ^\.travis\.yml$
 ^\.github$
-^doc$
-^Meta$
+^_pkgdown\.yml$
+^pkgdown$
+^docs$
 ^codecov\.yml$
 ^CRAN-RELEASE$
+^doc$
+^Meta$

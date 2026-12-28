@@ -7,42 +7,30 @@
 rSL(x, pto_lat, digits = 4)
 }
 \arguments{
-\item{x}{Selection of Ellipsoid to work between 1 = 'PSAD-56', 2 = 'SAD-69',
-3 = 'WGS-84',    4 ='GRS-80 (SIRGAS)'.}
+\item{x}{Selection of Ellipsoid: row number of \link{Ellipsoids} or a name, e.g.
+\code{5} or \code{"GRS80"}. (In the original release the row numbers were 1 =
+PSAD-56, 2 = SAD-69 and 3 = WGS-84; in the table row 3 is MERIT, so use
+the names.)}
 
-\item{pto_lat}{Point name and the latitude in radians as data.frame.}
+\item{pto_lat}{Point name and latitude in radians as a data frame.}
 
-\item{digits}{Number of digits are \code{\link{round}ed} to. DEFAULT: 4}
+\item{digits}{Number of digits to \code{\link[=round]{round()}} to. DEFAULT: 4}
 }
 \value{
-data.frame with the data in the following order: "Pt", "r", "S", "L".
+A data frame with columns \code{Pt}, \code{r}, \code{S}, \code{L}.
 }
 \description{
-With this function it is possible to calculate the value of r, S and L.
+For a latitude \code{lat} (radians) on the selected ellipsoid, computes
+\itemize{
+\item \code{r}: radius of the parallel, \eqn{N \cos\varphi};
+\item \code{S}: \eqn{M \varphi} (meridional radius times latitude);
+\item \code{L}: \eqn{N \cos\varphi \, \varphi}.
+}
+These are the formulas of the original release, kept unchanged. The S and L
+definitions are approximations that are only meaningful for small latitudes;
+see the NEWS file.
 }
 \examples{
-\donttest{
-# Point name
-Pto <- "St1"
-
-# Latitude
-g <- -33
-m <- 38
-s <- 30.123456
-
-rad_lat <- radians(g, m, s)
-print(rad_lat)
-
-# Ellipsoidal height and Horizontal distance as data.frame
-pto_lat <- data.frame(Pto, rad_lat)
-
-# To know the ellipsoids and the order open the Ellipsoids in the package
-# and look for it number
-Ellip <- Ellipsoids
-#View(Ellip)
-
-# We choose the number 47 which is WGS84
-value <- rSL(47, pto_lat, digits = 4)
-print(value)
-}
+pto_lat <- data.frame(Pt = "St1", rad_lat = radians(-33, 38, 30.123456))
+rSL("WGS84", pto_lat, digits = 4)
 }
