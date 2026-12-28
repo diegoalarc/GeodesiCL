@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="test" xmlns="http://www.topografix.com/GPX/1/1">
+  <wpt lat="-33.641700" lon="-71.312457"><ele>31.885</ele><name>Santiago &amp; base</name></wpt>
+  <wpt lat="-27.100000" lon="-109.400000"><ele>100.0</ele><name>Rapa Nui</name></wpt>
+</gpx>

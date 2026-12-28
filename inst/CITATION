@@ -1,0 +1,23 @@
+bibentry(
+  "Manual",
+  title = "GeodesiCL: Geometric Geodesy and Topography Functions",
+  author = c(
+    person("Diego Alonso", "Alarcon Diaz", role = c("aut", "cre"),
+           email = "diego.alarcondiaz@gmail.com"),
+    person("Karla Francisca", "Riquelme Carrillo", role = "aut")
+  ),
+  year = "2026",
+  note = "R package version 2.0.0",
+  url = "https://github.com/diegoalarc/GeodesiCL",
+  textVersion = paste(
+    "Alarcon Diaz, D. A. and Riquelme Carrillo, K. F. (2026).",
+    "GeodesiCL: Geometric Geodesy and Topography Functions.",
+    "R package version 2.0.0. https://github.com/diegoalarc/GeodesiCL"
+  ),
+  header = "To cite GeodesiCL in publications, use:",
+  footer = paste(
+    "The methods are described in Karney (2011) for the Transverse Mercator projection,",
+    "Vincenty (1975) for geodesics and Baselga et al. (2014) for refraction;",
+    "see help(package = \"GeodesiCL\") for the full references."
+  )
+)

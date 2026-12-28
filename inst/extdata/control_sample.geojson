@@ -1,0 +1,6 @@
+{"type":"FeatureCollection","features":[
+{"type":"Feature","properties":{"name":"SANT"},"geometry":{"type":"Point","coordinates":[-70.6667,-33.1500,550]}},
+{"type":"Feature","properties":{"name":"RAPA"},"geometry":{"type":"Point","coordinates":[-109.3497,-27.1500,80]}},
+{"type":"Feature","properties":{"name":"CONC"},"geometry":{"type":"Point","coordinates":[-73.0500,-36.8333,5]}},
+{"type":"Feature","properties":{"name":"PUER"},"geometry":{"type":"Point","coordinates":[-72.9500,-41.4667,30]}}
+]}

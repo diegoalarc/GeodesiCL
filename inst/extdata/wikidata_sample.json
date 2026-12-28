@@ -1,0 +1,6 @@
+{"head":{"vars":["item","itemLabel","coord"]},"results":{"bindings":[
+{"item":{"type":"uri","value":"http://www.wikidata.org/entity/Q1001"},"itemLabel":{"xml:lang":"en","type":"literal","value":"Synthetic test point A"},"coord":{"type":"literal","value":"Point(-70.6483 -33.4489)","datatype":"http://www.opengis.net/ont/geosparql#wktLiteral"}},
+{"item":{"type":"uri","value":"http://www.wikidata.org/entity/Q1002"},"itemLabel":{"xml:lang":"en","type":"literal","value":"Synthetic test point B \u00e9"},"coord":{"type":"literal","value":"Point(-71.3125 -27.1)","datatype":"http://www.opengis.net/ont/geosparql#wktLiteral"}},
+{"item":{"type":"uri","value":"http://www.wikidata.org/entity/Q1003"},"coord":{"type":"literal","value":"Point(-68.9 -41.2)","datatype":"http://www.opengis.net/ont/geosparql#wktLiteral"}},
+{"item":{"type":"uri","value":"http://www.wikidata.org/entity/Q1004"},"itemLabel":{"xml:lang":"en","type":"literal","value":"No coordinate"}}
+]}}

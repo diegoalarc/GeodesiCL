@@ -1,0 +1,101 @@
+url: https://diegoalarc.github.io/GeodesiCL/
+
+template:
+  bootstrap: 5
+  includes:
+    # Visitor counting with GoatCounter (privacy-friendly, no cookies).
+    # Replace MYCODE with your GoatCounter site code, e.g. https://yourcode.goatcounter.com/count
+    # and enable "Allow adding visitor counts on your website" in the GoatCounter settings.
+    in_header: |
+      <script data-goatcounter="https://MYCODE.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+
+reference:
+  - title: Ellipsoids
+    desc: Reference ellipsoid parameters and derived quantities.
+    contents:
+      - ellipsoid_info
+      - "E2"
+      - "E3"
+      - "M"
+      - "N"
+  - title: Angles and coordinates
+    contents:
+      - sexagesimal
+      - radians
+      - dd_to_dms
+      - cartesian
+      - geodesic
+  - title: Projections (UTM / Transverse Mercator)
+    contents:
+      - LongLatToUTM
+      - UTMtoLongLat
+      - TO_TM
+      - UTM_zone_hemisphere
+      - scalfactor
+      - scale_factors
+  - title: Distances and reductions
+    contents:
+      - geodis
+      - grid_distance
+      - arch
+      - rSL
+  - title: Geodesics and datums
+    contents:
+      - geodesic_inverse
+      - geodesic_direct
+      - helmert_transform
+      - make_datum
+      - datum_info
+  - title: Networks, anchors and public data
+    contents:
+      - geodesic_net
+      - network_observations
+      - control_network
+      - anchor_coordinate
+      - anchor_on_datum
+      - fetch_usgs_earthquakes
+      - fetch_wikidata_coordinates
+      - cite_public_data
+      - public_data_sources
+  - title: Levelling and heights
+    contents:
+      - curvature_refraction
+      - trig_leveling
+      - ortho_height
+  - title: Plane geometry (COGO)
+    contents:
+      - inverse_plane
+      - forward_plane
+      - polygon_area
+  - title: Reading and writing data
+    desc: CSV, text, Excel (.xlsx) and GPX files, read with base R only.
+    contents:
+      - read_points
+      - write_points
+      - read_data
+  - title: Control points and providers' formats
+    desc: Read and write SINEX (IGS, SIRGAS), KML, GeoJSON, CSV, Excel and GPX control points.
+    contents:
+      - read_control_points
+      - write_control_points
+      - control_formats
+  - title: Traverses and bearings
+    contents:
+      - traverse_bowditch
+      - azimuth_to_bearing
+      - bearing_to_azimuth
+  - title: Satellite images and classification
+    desc: Spectral indices and basic classifiers on band values (no imagery library needed).
+    contents:
+      - spectral_index
+      - ndvi_classes
+      - classify_kmeans
+      - classify_nearest
+      - classification_accuracy
+      - class_area_ha
+  - title: Plotting and data
+    contents:
+      - PlotLongLat
+      - Ellipsoids
+      - Sin_1
+      - GeodesiCL-package

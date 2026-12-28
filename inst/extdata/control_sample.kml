@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document>
+<Placemark><name>SANT</name><Point><coordinates>-70.6667,-33.1500,550</coordinates></Point></Placemark>
+<Placemark><name>RAPA</name><Point><coordinates>-109.3497,-27.1500,80</coordinates></Point></Placemark>
+<Placemark><name>CONC</name><Point><coordinates>-73.0500,-36.8333,5</coordinates></Point></Placemark>
+<Placemark><name>PUER</name><Point><coordinates>-72.9500,-41.4667,30</coordinates></Point></Placemark>
+</Document></kml>
